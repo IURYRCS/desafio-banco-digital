@@ -1,0 +1,10 @@
+*.class
+*.jar
+*.war
+*.log
+.idea/
+.vscode/
+*.iml
+bin/
+out/
+target/
